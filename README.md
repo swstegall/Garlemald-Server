@@ -3,12 +3,12 @@
 [![License: AGPL v3](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue.svg)](LICENSE.md)
 [![Rust](https://img.shields.io/badge/rust-1.95-orange.svg)](rust-toolchain.toml)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey.svg)](#quick-start)
-[![Discord](https://img.shields.io/badge/discord-join-5865F2.svg)](https://discord.gg/GUDC2pDNGD)
+[![Discord](https://img.shields.io/badge/discord-join-5865F2.svg)](https://discord.gg/eH7mw8JsAu)
 
 > **Bahamut is the new home of the FINAL FANTASY XIV 1.23b development I am
 > working on moving forward.** If you'd like to participate as a developer or
 > tester, or try our hosted server, join our Discord:
-> <https://discord.gg/GUDC2pDNGD>
+> <https://discord.gg/eH7mw8JsAu>
 
 A private-server emulator for **FINAL FANTASY XIV v1.23b** — the final
 patch of the original 1.0 release, not *A Realm Reborn* — written from
@@ -183,7 +183,7 @@ pull request:
 ## Contributing
 
 Contributions are welcome. The short version: ask for collaborator + project-board
-access on the [Bahamut Discord](https://discord.gg/GUDC2pDNGD), pick an issue from
+access on the [Bahamut Discord](https://discord.gg/eH7mw8JsAu), pick an issue from
 the board's **Ready** column, branch off **`develop`**, keep CI green (`fmt` /
 `clippy` / `build` / `test`), and open a PR into **`develop`**. The full
 walkthrough is in **[`CONTRIBUTING.md`](CONTRIBUTING.md)**.
@@ -237,4 +237,4 @@ under which this project is distributed.
 Development discussion, bug reports, and questions for the maintainer
 happen on the Bahamut Discord:
 
-<https://discord.gg/GUDC2pDNGD>
+<https://discord.gg/eH7mw8JsAu>

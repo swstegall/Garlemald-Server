@@ -18,7 +18,7 @@ assigned issue → PR using only these docs:
 Development is coordinated through the project **Discord** and a shared **GitHub
 project board**.
 
-- Join the Bahamut Discord: <https://discord.gg/GUDC2pDNGD> (development has
+- Join the Bahamut Discord: <https://discord.gg/eH7mw8JsAu> (development has
   moved there from the Garlemald Discord).
 - Ask a maintainer (in Discord) to add you as a **collaborator** on:
   - the **Garlemald-Server** repository, and
